@@ -7,7 +7,7 @@
 //    Console.WriteLine();
 //}
 
-int[][] numbers = new int[3][];
+int[][] numbers = new int[3][];//Просто комент
 numbers[0] = new int[] { 1, 2 };
 numbers[1] = new int[] { 1, 2, 3 };
 numbers[2] = new int[] { 1, 2, 3, 4, 5 };
