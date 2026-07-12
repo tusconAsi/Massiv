@@ -15,7 +15,7 @@ foreach (int[] row in numbers)
 {
     foreach (int number in row)
     {
-        Console.Write($"{number} \t");
+        Console.Write($"{number} \t");//Саня дороу
     }
     Console.WriteLine();
 }
